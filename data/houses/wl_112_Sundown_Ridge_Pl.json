@@ -1,0 +1,13 @@
+{
+  "house_id": "WL_112_Sundown_Ridge_Pl",
+  "purchase_price": 520000.0,
+  "tax_rate": 0.0235,
+  "hoa_annual": 1100.0,
+  "insurance_annual": 2600.0,
+  "maintenance_pct": 0.0125,
+  "closing_cost_pct": 0.03,
+  "selling_cost_pct": 0.07,
+  "initial_repairs": 0.0,
+  "incentives_credit": 0.0,
+  "tax_growth_mode": "value_linked"
+}

@@ -1,0 +1,14 @@
+{
+  "house_id": "GCP_228_Silver_Sage_Ct",
+  "purchase_price": 549894.0,
+  "tax_rate": 0.0278,
+  "hoa_annual": 1176.0,
+  "insurance_annual": 2400.0,
+  "maintenance_pct": 0.0075,
+  "closing_cost_pct": 0.03,
+  "selling_cost_pct": 0.07,
+  "initial_repairs": 0.0,
+  "incentives_credit": 19000.0,
+  "tax_growth_mode": "value_linked",
+  "appreciation_rate": 0.03
+}
